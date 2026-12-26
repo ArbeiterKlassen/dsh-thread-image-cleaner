@@ -91,4 +91,4 @@ python tombstone_images.py --copy %TEMP%\clean-copy\session.v4.jsonl.zstd
 
 ## 许可
 
-[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
+[MIT + No Capture (MITNC-1.1)](LICENSE)
